@@ -42,7 +42,7 @@
         "rector/rector": "^2.0.16",
         "roave/infection-static-analysis-plugin": "^1.35",
         "spatie/phpunit-watcher": "^1.24",
-        "symfony/http-client": "^6.4 || ^7.0",
+        "symfony/http-client": "^8.2.2",
         "vimeo/psalm": "^5.26.1 || ^6.10.3",
         "yiisoft/code-style": "^1.1"
     },
